@@ -65,9 +65,11 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 
 ### 5. 必须按照linux社区的代码风格修改，参考Documentation/process/coding-style.rst
 
-### 6. 确保修改后的代码可以编译成功，静态检查不能有错误
+### 6. 编码风格、缩进、变量命名风格、函数结构风格、补丁拆分粒度参考作者chengzhihao1@huawei.com的历史提交来写
 
-### 7. 如果补丁是修复问题或性能优化相关的，commit message按照问题现象描述、问题触发流程和修复方案来写。参考会话中之前讨论过生成的markdown文件。
+### 7. 确保修改后的代码可以编译成功，静态检查不能有错误
+
+### 8. 如果补丁是修复问题或性能优化相关的，commit message按照问题现象描述、问题触发流程和修复方案来写。参考作者chengzhihao1@huawei.com的提交风格来写
 
 ## 执行流程
 1. 修改代码，并用git生成提交，提交的commit message格式遵守社区规范，参考Documentation/process/submitting-patches.rst。
